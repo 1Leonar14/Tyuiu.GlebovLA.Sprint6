@@ -12,4 +12,10 @@
     <ProjectReference Include="..\Tyuiu.GlebovLA.Sprint6.Task6.V20.Lib\Tyuiu.GlebovLA.Sprint6.Task6.V20.Lib.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Reference Include="tyuiu.cources.programming.interfaces">
+      <HintPath>..\tyuiu.cources.programming.interfaces.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>

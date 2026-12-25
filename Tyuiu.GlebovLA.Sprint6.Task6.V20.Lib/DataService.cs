@@ -5,7 +5,7 @@ using tyuiu.cources.programming.interfaces.Sprint6;
 
 namespace Tyuiu.GlebovLA.Sprint6.Task6.V20.Lib;
 
-public class DataService
+public class DataService : ISprint6Task6V20
 {
     public string CollectTextFromFile(string path)
     {

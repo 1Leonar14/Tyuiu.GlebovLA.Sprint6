@@ -1,5 +1,6 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.GlebovLA.Sprint6.Task6.V20.Lib;
+using tyuiu.cources.programming.interfaces.Sprint6;
 
 namespace Tyuiu.GlebovLA.Sprint6.Task6.V20.Test;
 
@@ -21,7 +22,7 @@ public class DataServiceTest
         try
         {
             File.WriteAllText(path, input);
-            DataService ds = new DataService();
+            ISprint6Task6V20 ds = new DataService();
             string actual = ds.CollectTextFromFile(path);
             Assert.AreEqual(expected, actual);
         }
@@ -35,7 +36,7 @@ public class DataServiceTest
     public void MissingFileThrowsFileNotFoundException()
     {
         string path = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString() + ".txt");
-        DataService ds = new DataService();
+        ISprint6Task6V20 ds = new DataService();
 
         Assert.ThrowsException<FileNotFoundException>(() => ds.CollectTextFromFile(path));
     }

@@ -2,12 +2,13 @@
 using System.IO;
 using System.Windows.Forms;
 using Tyuiu.GlebovLA.Sprint6.Task6.V20.Lib;
+using tyuiu.cources.programming.interfaces.Sprint6;
 
 namespace Tyuiu.GlebovLA.Sprint6.Task6.V20;
 
 public partial class FormMain : Form
 {
-    private readonly DataService ds = new DataService();
+    private readonly ISprint6Task6V20 ds = new DataService();
     private string openFilePath = string.Empty;
 
     public FormMain()
